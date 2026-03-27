@@ -1,0 +1,29 @@
+ROBOT SIMULATION REPORT (From Last Run)
+========================================
+
+STRUCTURE:
+- Environment
+- Perception
+- Action
+- Performance
+- Robot
+
+ALGORITHM:
+Random walk with obstacle avoidance & collection
+
+TEST DATA:
+Grid: 30x30
+Buildings: 2
+
+PERFORMANCE:
+Steps: 405
+Collected: 39
+Humans Encountered: 35
+Paths Selected: 35
+Paths Avoided: 40
+Visited Cells: 158
+Efficiency: 0.096
+Time (s): 0.28
+
+PATH LENGTH:
+405

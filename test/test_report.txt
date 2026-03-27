@@ -1,0 +1,163 @@
+
+Start: test_collect
+Testing dirt collection
+Verifying dirt collection at (5,5)
+Expected: 0
+Actual:  0 
+Passed
+
+Verifying performance update after collection
+Expected: 1 collected
+Actual:  1 
+Passed
+
+End:   test_collect -> Passed
+
+Start: test_execute_calculation
+Calculating next step coordinates
+Verifying UP action from (5,5)
+Expected: (4,5)
+Actual:  (4, 5) 
+Passed
+
+Verifying DOWN action from (4,4)
+Expected: (5,4)
+Actual:  (5, 4) 
+Passed
+
+Verifying LEFT action from (3,3)
+Expected: (3,2)
+Actual:  (3, 2) 
+Passed
+
+Verifying RIGHT action from (2,2)
+Expected: (2,3)
+Actual:  (2, 3) 
+Passed
+
+End:   test_execute_calculation -> Passed
+
+Start: test_add_restricted_area
+Verifying restricted area creation
+Verifying restricted area coordinates (1,1) to (2,2)
+Expected: 2
+Actual:  2 
+Passed
+
+Verifying restricted area coordinates (1,1)
+Expected: 2
+Actual:  2 
+Passed
+
+End:   test_add_restricted_area -> Passed
+
+Start: test_grid_initialization
+Checking grid dimensions (10x10)
+Verifying gird len.
+Expected: 10
+Actual:  10 
+Passed
+
+Verifying grid row length.
+Expected: 10
+Actual:  10 
+Passed
+
+Verifying initial cell value.
+Expected: 0
+Actual:  0 
+Passed
+
+End:   test_grid_initialization -> Passed
+
+Start: test_is_boundary
+Checking boundary logic
+Verifying boundary coordinates (0,5)
+Expected: True
+Actual:  True 
+Passed
+
+Verifying non-boundary coordinates (5,5)
+Expected: False
+Actual:  False 
+Passed
+
+End:   test_is_boundary -> Passed
+
+Start: test_is_valid
+Checking valid vs invalid coordinates
+Verifying valid coordinates (0,0)
+Expected: True
+Actual:  True 
+Passed
+
+Verifying invalid coordinates (-1,0)
+Expected: False
+Actual:  False 
+Passed
+
+Verifying invalid coordinates (10,10)
+Expected: False
+Actual:  False 
+Passed
+
+End:   test_is_valid -> Passed
+
+Start: test_location_lists
+Verifying list categorization
+Verifying dirt cell (0,0)
+Expected: (0,0) in dirt list
+Actual:  True 
+Passed
+
+Verifying restricted cell (0,1)
+Expected: (0,1) in restricted list
+Actual:  True 
+Passed
+
+End:   test_location_lists -> Passed
+.
+
+Testing Human Placement (10% of accessible area)
+number of human: 9 
+
+Calculated: 9 humans placed. Expected: 9.
+Test Passed
+
+Testing Performance Counters Update
+Initial human encounter count is 0.
+Initial paths selected count is 0.
+Initial path decision counts are 0.
+
+Shortest path length: 1
+Human encounter counter is 1.
+Paths selected counter is 1.
+Paths avoided counter is 1.
+Counters updated correctly.
+Test Passed
+
+Testing BFS Path Selection to Nearest Dirt
+Shortest path length: 3
+First steps of shortest paths: [(6, 5), (5, 6)]
+Expected first steps to be either (5, 6) or (6, 5).
+Shortest paths correctly identified with valid first steps.
+Test Passed
+
+
+Start: test_sense_surroundings
+Sensing nearby objects
+Verifying perception of restricted area to the right of (1,1)
+Expected: 2
+Actual:  2 
+Passed
+
+End:   test_sense_surroundings -> Passed
+
+Start: test_efficiency
+Calculating performance metrics
+Verifying efficiency calculation
+Expected: 0.5
+Actual:  0.5 
+Passed
+
+End:   test_efficiency -> Passed
